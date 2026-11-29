@@ -1,0 +1,10 @@
+.fk-tabs { display: flex; gap: 6px; margin: 8px 0; }
+.fk-tabs .fk-tab { flex: 1; opacity: .6; }
+.fk-tabs .fk-tab.active { opacity: 1; }
+.fk-add { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+.fk-item { display: flex; align-items: center; gap: 6px; padding: 4px 0; }
+.fk-iname { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fk-empty { opacity: .6; font-style: italic; padding: 6px 0; }
+.fk-status { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+#fk-dot { width: 10px; height: 10px; border-radius: 50%; background: #9e9e9e; }
+#fk-dot.on { background: #4caf50; box-shadow: 0 0 6px #4caf50; }
